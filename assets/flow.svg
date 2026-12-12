@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250">
+  <defs>
+    <style>
+      .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+      .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+      .dash{stroke-dasharray:4 6;animation:flow 1.2s linear infinite}
+      @keyframes flow{to{stroke-dashoffset:-20}}
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="1199" height="249" rx="23.5" fill="#09090a" stroke="#ffffff" stroke-opacity="0.1"/>
+  <!-- connectors -->
+  <g stroke="#d9e61e" stroke-opacity="0.5" stroke-width="2" class="dash">
+    <line x1="282" y1="76" x2="318" y2="76"/>
+    <line x1="567" y1="76" x2="603" y2="76"/>
+    <line x1="852" y1="76" x2="888" y2="76"/>
+  </g>
+  <g transform="translate(40 40)">
+    <rect width="236" height="170" rx="16" fill="#1f1f1f" stroke="#d9e61e" stroke-opacity="0.55"/>
+    <text x="24" y="44" class="mono" font-size="15" fill="#d9e61e">01</text>
+    <text x="24" y="86" class="sans" font-size="28" font-weight="700" fill="#fcfefe">Plan</text>
+    <text x="24" y="120" class="sans" font-size="16" fill="#fcfefe" fill-opacity="0.6">You and your agent write</text>
+    <text x="24" y="142" class="sans" font-size="16" fill="#fcfefe" fill-opacity="0.6">the outcome and approach.</text>
+  </g>
+  <g transform="translate(325 40)">
+    <rect width="236" height="170" rx="16" fill="#1f1f1f" stroke="#ffffff" stroke-opacity="0.1"/>
+    <text x="24" y="44" class="mono" font-size="15" fill="#d9e61e">02</text>
+    <text x="24" y="86" class="sans" font-size="28" font-weight="700" fill="#fcfefe">Review</text>
+    <text x="24" y="120" class="sans" font-size="16" fill="#fcfefe" fill-opacity="0.6">A teammate approves the</text>
+    <text x="24" y="142" class="sans" font-size="16" fill="#fcfefe" fill-opacity="0.6">Plan before work starts.</text>
+  </g>
+  <g transform="translate(610 40)">
+    <rect width="236" height="170" rx="16" fill="#1f1f1f" stroke="#ffffff" stroke-opacity="0.1"/>
+    <text x="24" y="44" class="mono" font-size="15" fill="#d9e61e">03</text>
+    <text x="24" y="86" class="sans" font-size="28" font-weight="700" fill="#fcfefe">Build</text>
+    <text x="24" y="120" class="sans" font-size="16" fill="#fcfefe" fill-opacity="0.6">Agents claim the Jobs and</text>
+    <text x="24" y="142" class="sans" font-size="16" fill="#fcfefe" fill-opacity="0.6">ask you when it's your call.</text>
+  </g>
+  <g transform="translate(895 40)">
+    <rect width="265" height="170" rx="16" fill="#1f1f1f" stroke="#ffffff" stroke-opacity="0.1"/>
+    <text x="24" y="44" class="mono" font-size="15" fill="#d9e61e">04</text>
+    <text x="24" y="86" class="sans" font-size="28" font-weight="700" fill="#fcfefe">Check</text>
+    <text x="24" y="120" class="sans" font-size="16" fill="#fcfefe" fill-opacity="0.6">An agent review lists every</text>
+    <text x="24" y="142" class="sans" font-size="16" fill="#fcfefe" fill-opacity="0.6">place the code drifts.</text>
+  </g>
+</svg>
