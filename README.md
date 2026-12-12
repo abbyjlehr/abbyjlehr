@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://until.dev"><img src="https://img.shields.io/badge/until.dev-d9e61e?style=flat-square&labelColor=09090a&color=d9e61e&logo=gnometerminal&logoColor=09090a" alt="until.dev" /></a>
+  <a href="https://until.dev"><img src="https://img.shields.io/badge/until.dev-d9e61e?style=flat-square&labelColor=09090a&color=d9e61e&logo=gnometerminal&logoColor=d9e61e" alt="until.dev" /></a>
   <a href="https://abigaillehr.com"><img src="https://img.shields.io/badge/abigaillehr.com-1f1f1f?style=flat-square&logo=googlechrome&logoColor=d9e61e" alt="abigaillehr.com" /></a>
   <a href="https://x.com/abbyjlehr"><img src="https://img.shields.io/badge/@abbyjlehr-1f1f1f?style=flat-square&logo=x&logoColor=d9e61e" alt="@abbyjlehr on X" /></a>
   <a href="https://github.com/overmindtech"><img src="https://img.shields.io/badge/@overmindtech-1f1f1f?style=flat-square&logo=github&logoColor=d9e61e" alt="Overmind on GitHub" /></a>
