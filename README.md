@@ -32,11 +32,11 @@ Coding agents are fast, and they'll make every decision for you if you let them.
 ### Try it
 
 ```bash
-brew install --cask until-dev/tap/until   # macOS (Apple Silicon) and Linux
-cd your-repo && untl                     # set up a Workspace and open the dashboard
+brew install --cask until-dev/tap/until
+cd your-repo && untl
 ```
 
-On Linux you can also install it with apt or dnf. See **[until.dev](https://until.dev)** for those commands. until is in beta and we're building it in public.
+The first command installs until with Homebrew on macOS (Apple Silicon) or Linux. The second sets up a Workspace in your repo and opens the dashboard. On Linux you can also install it with apt or dnf. See **[until.dev](https://until.dev)** for those commands. until is in beta and we're building it in public.
 
 ## ▍ Toolbox
 
