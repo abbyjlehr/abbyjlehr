@@ -20,10 +20,10 @@ Coding agents will make every decision for you if you let them, and every decisi
 </p>
 
 <p align="center">
-  <img src="./assets/terminal.svg" alt="The untl dashboard: a Plan waiting on you for review, and two agents working on Jobs for the new until.dev homepage." width="100%" />
+  <img src="./assets/terminal.svg" alt="My untl dashboard: a GitHub star button for until.dev and UGC videos in progress, and the product demo clips for December waiting on a Plan review." width="100%" />
 </p>
 
-<p align="center"><sub>The <code>untl</code> dashboard: what's waiting on you, and what your agents are working on.</sub></p>
+<p align="center"><sub>My <code>untl</code> dashboard right now: what's ready for me and what I'm working on.</sub></p>
 
 ### Try it
 
