@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250"><g transform="translate(0.0 0)">
+      <rect x=".5" y=".5" width="284.0" height="249" fill="#09090a" stroke="#fff" stroke-opacity=".12"/>
+      <rect width="285.0" height="4" fill="#d9e61e"/>
+      <rect x="28" y="40" width="40" height="28" fill="#2a2a2c"/>
+      <text x="48" y="59" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="700" fill="#fcfefe">01</text>
+      <text x="28" y="128" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="32" font-weight="700" letter-spacing="-.5" fill="#fcfefe">Plan.</text>
+      <text x="28" y="178" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" fill="#fcfefe" fill-opacity=".66">Agree what gets built</text>
+      <text x="28" y="208" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" fill="#fcfefe" fill-opacity=".66">before anyone builds it.</text>
+    </g><g transform="translate(305.0 0)">
+      <rect x=".5" y=".5" width="284.0" height="249" fill="#09090a" stroke="#fff" stroke-opacity=".12"/>
+      <rect width="285.0" height="4" fill="#d9e61e"/>
+      <rect x="28" y="40" width="40" height="28" fill="#2a2a2c"/>
+      <text x="48" y="59" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="700" fill="#fcfefe">02</text>
+      <text x="28" y="128" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="32" font-weight="700" letter-spacing="-.5" fill="#fcfefe">Review.</text>
+      <text x="28" y="178" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" fill="#fcfefe" fill-opacity=".66">A teammate approves the</text>
+      <text x="28" y="208" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" fill="#fcfefe" fill-opacity=".66">Plan before work starts.</text>
+    </g><g transform="translate(610.0 0)">
+      <rect x=".5" y=".5" width="284.0" height="249" fill="#09090a" stroke="#fff" stroke-opacity=".12"/>
+      <rect width="285.0" height="4" fill="#d9e61e"/>
+      <rect x="28" y="40" width="40" height="28" fill="#2a2a2c"/>
+      <text x="48" y="59" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="700" fill="#fcfefe">03</text>
+      <text x="28" y="128" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="32" font-weight="700" letter-spacing="-.5" fill="#fcfefe">Build.</text>
+      <text x="28" y="178" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" fill="#fcfefe" fill-opacity=".66">Agents claim the Jobs and</text>
+      <text x="28" y="208" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" fill="#fcfefe" fill-opacity=".66">ask when a call is yours.</text>
+    </g><g transform="translate(915.0 0)">
+      <rect x=".5" y=".5" width="284.0" height="249" fill="#09090a" stroke="#fff" stroke-opacity=".12"/>
+      <rect width="285.0" height="4" fill="#d9e61e"/>
+      <rect x="28" y="40" width="40" height="28" fill="#2a2a2c"/>
+      <text x="48" y="59" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="700" fill="#fcfefe">04</text>
+      <text x="28" y="128" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="32" font-weight="700" letter-spacing="-.5" fill="#fcfefe">Check.</text>
+      <text x="28" y="178" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" fill="#fcfefe" fill-opacity=".66">See exactly where the</text>
+      <text x="28" y="208" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" fill="#fcfefe" fill-opacity=".66">code left the Plan.</text>
+    </g></svg>
